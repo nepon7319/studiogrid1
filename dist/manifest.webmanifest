@@ -1,0 +1,11 @@
+{
+  "name": "Studiogrid Studio Cockpit",
+  "short_name": "Studiogrid",
+  "description": "Fitnessstudio-Verwaltung für Mitglieder, Verträge, Zahlungen, Zutritt und Wachstum.",
+  "start_url": "./#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef3f1",
+  "theme_color": "#0e2a32",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
